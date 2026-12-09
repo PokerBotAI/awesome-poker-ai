@@ -116,6 +116,7 @@ SpinGPT is the notable exception — but it requires solver-generated training d
 |------|---------|-------------|
 | GTO Wizard | [gtowizard.com](https://gtowizard.com/) | AI-powered solver + trainer with on-demand solving. In 2025, partnered with GGPoker, WPN, and WPT Global for [anti-RTA detection](https://blog.gtowizard.com/towards-a-safer-poker-ecosystem/) — tracking real-time solver use during play |
 | PokerSnowie | [pokersnowie.com](https://www.pokersnowie.com/) | Neural network poker coach with play-against-AI mode |
+| PokerEFX | [pokerefx.com](https://pokerefx.com/en/) | Free browser trainer for tournament poker built on its own preflop CFR solver: 1,000+ preflop charts (ChipEV, ICM, PKO, final table), a hand simulator that grades every decision with its EV in big blinds, push/fold and ICM calculators. No sign-up; English and Spanish |
 
 ## AI Poker Bots
 
